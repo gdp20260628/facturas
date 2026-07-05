@@ -1,0 +1,3 @@
+nro_factura,fecha,cliente,ruc_dni,subtotal,iva,total,fecha_registro
+FAC-0001,2026-07-04,Juan Pérez,12345678901,900.0,162.0,1062.0,2026-07-04 20:12:41
+FAC-0001,2026-07-04,Juan Pérez,12345678901,825.0,148.5,973.5,2026-07-04 20:14:10
